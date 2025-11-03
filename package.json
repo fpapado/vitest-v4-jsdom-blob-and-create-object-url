@@ -1,0 +1,18 @@
+{
+  "name": "vitest-v4-jsdom-blob-and-create-object-url",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.0",
+  "devDependencies": {
+    "happy-dom": "20.0.10",
+    "jsdom": "27.1.0",
+    "vitest": "4.0.6"
+  }
+}
